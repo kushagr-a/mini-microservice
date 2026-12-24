@@ -1,0 +1,7 @@
+fastapi 
+uvicorn[standard]
+pymongo 
+python-dotenv
+
+# command to install dependencies
+# pip install -r requirements.txt
